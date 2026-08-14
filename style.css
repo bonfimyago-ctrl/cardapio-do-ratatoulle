@@ -1,0 +1,107 @@
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; background: #fdf8f2; color: #333; }
+
+
+header { 
+  text-align: center; 
+  padding: 2rem; 
+  background: #8b3e26; 
+  color: #fff;
+}
+header h1 { font-size: 2.5rem; }
+header p { font-size: 1.1rem; opacity: 0.9; }
+
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.5rem auto;
+  width: calc(100% - 2rem);
+  max-width: 800px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.card h2 { margin-bottom: 1rem; color: #8b3e26; }
+
+
+.menu li[data-tipo="vegetariano"] { border-left: 4px solid #2e7d32; }
+.menu li[data-tipo="carne"] { border-left: 4px solid #c62828; }
+.menu li {
+  display: flex;
+  justify-content: space-between;
+  padding: .6rem 1rem;
+  margin-bottom: .5rem;
+  background: #fafafa;
+  border-radius: 8px;
+}
+.preco { font-weight: bold; color: #8b3e26; }
+
+
+.pratos > .item { 
+  border: 1px solid #ddd;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+}
+.pratos .item h3 + p { 
+  margin-top: .3rem;
+  color: #555;
+}
+.pratos .item p ~ small { 
+  display: block;
+  margin-top: .3rem;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+
+.combos li:nth-child(odd) { background: #fff3e0; } 
+.combos li:nth-child(3n) { font-weight: bold; } 
+.combos li:not(.promocao) span { color: #333; } 
+
+  
+  
+
+.combos li {
+  display: flex;
+  justify-content: space-between;
+  padding: .7rem 1rem;
+  margin-bottom: .5rem;
+  border-radius: 8px;
+}
+
+
+.barra {
+  padding: 1rem;
+  margin: .8rem 0;
+  background: #8b3e26;
+  color: #fff;
+  border-radius: 8px;
+  text-align: center;
+}
+#b1 { width: 50%; }
+#b2 { width: calc(100% - 80px); }
+#b3 { width: 20vw; }
+#b4 { width: calc(8rem + 10px); }
+
+.barra {
+  padding: 1rem;
+  margin: .8rem 0;
+  background: #8b3e26;
+  color: #fff;
+  border-radius: 8px;
+  text-align: center;
+}
+#b1 { width: 50%; }
+#b2 { width: calc(100% - 80px); }
+#b3 { width: 20vw; }
+#b4 { width: calc(8rem + 10px); }
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #333;
+  color: #fff;
+  margin-top: 2rem;
+}
